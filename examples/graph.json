@@ -1,0 +1,11 @@
+﻿{
+  "t": 2,
+  "seed": 7,
+  "print_t": true,
+  "fields": [
+    {"id": "n", "kind": "int", "min": 5, "max": 5},
+    {"id": "m", "kind": "int", "min": 6, "max": 6},
+    {"id": "graph", "kind": "graph", "n_ref": "n", "m_ref": "m", "start": 1, "directed": false, "connected": true, "simple": true, "weighted": false}
+  ],
+  "layout": [["n", "m"], ["graph"]]
+}

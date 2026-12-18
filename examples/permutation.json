@@ -1,0 +1,10 @@
+﻿{
+  "t": 1,
+  "seed": 1,
+  "print_t": false,
+  "fields": [
+    {"id": "n", "kind": "int", "min": 5, "max": 5},
+    {"id": "p", "kind": "permutation", "n_ref": "n", "start": 1}
+  ],
+  "layout": [["n"], ["p"]]
+}

@@ -1,0 +1,10 @@
+﻿{
+  "t": 3,
+  "seed": 42,
+  "print_t": true,
+  "fields": [
+    {"id": "n", "kind": "int", "min": 1, "max": 5},
+    {"id": "arr", "kind": "array", "size_ref": "n", "item": {"kind": "int", "min": -5, "max": 5}}
+  ],
+  "layout": [["n"], ["arr"]]
+}
